@@ -23,6 +23,10 @@ const features = [
     body: "Rough an STL or STEP model, a terrain from a map or a relief from an image, level by level, then finish it with parallel passes, waterline contours or a spiral. Stack several operations on the same model: with rest machining, each one only cuts where material is left. Holding tabs stand up from the stock bottom, so a model cut out all round stays put, and Furrow warns you when one has none. Go two-sided to flip the stock on locating pins and carve the bottom too, with one G-code file per side; operations that would hit a pin warn you first.",
   },
   {
+    title: "3D only where you need it",
+    body: "Mix relief and 2.5D operations on the same model to save machining time: 3D for the freeform parts, faster 2.5D operations for the rest. Turn an STL or STEP model's flat levels and outline into a drawing, with round holes ready to drill, then add the operations you want and set their depths. Limit roughing and finishing to the closed shapes you select: the tool's centre stays inside them, so it can cut up to its radius past their edges, but it follows the whole model and never cuts below its surface.",
+  },
+  {
     title: "Carve the landscape",
     body: "Find a place by name, coordinates or a Google Maps or OpenStreetMap link, then draw a rectangle, square, circle, ellipse or freehand area on the map. Preview the relief in 3D while you pick its size, exaggeration and base. It lands centred on the stock as a model, which you can download as a closed STL for 3D printing or another CAM, like any model.",
   },
@@ -54,7 +58,7 @@ const features = [
   <div class="mx-auto grid max-w-7xl gap-12 px-5 py-24 md:grid-cols-12 md:gap-8 md:px-10 md:py-36">
     <div class="md:col-span-4">
       <div class="md:sticky md:top-28">
-        <p data-scramble class="text-xs tracking-widest text-cut uppercase">OP 06 — Workflow</p>
+        <p data-scramble class="text-xs tracking-widest text-cut uppercase">OP 07 — Workflow</p>
         <h2 data-split class="mt-4 text-h2 font-semibold">From drawing to G&#8209;code</h2>
         <p class="mt-6 max-w-sm text-muted">
           Try it straight away: your projects stay in your browser until you create a free account,
